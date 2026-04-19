@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessories - Essentra</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- BRAND NAME -->
+<div class="brand">
+ESSENTRA
+</div>
+
+<!-- TOP BAR -->
+<header class="top-bar">
+    <div class="logo-section">
+        <div class="logo-box">
+            <img src="images/logo.png">
+        </div>
+        <div class="logo-text">
+            <span>Unleash</span>
+            <span>Your Essence</span>
+        </div>
+    </div>
+
+    <div class="icons">
+                <div class="profile-container">
+            <i class="fa-regular fa-user icon"></i>
+            <div class="profile-dropdown" id="profileMenu">
+                <p id="userDisplay">Guest</p>
+                <hr>
+                <a href="#" onclick="logout()">Sign Out</a>
+            </div>
+        </div>
+
+        <a href="cart.html">
+            <i class="fa-solid fa-bag-shopping icon"></i>
+        </a>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="signature.html">Signature Perfume</a>
+<a href="best seller.html#best-seller">Best Seller</a>
+<a href="accessories.html">Accessories</a>
+<a href="gift pack.html">Gift Pack</a>
+</nav>
+
+<h1 class="page-title">Accessories</h1>
+
+<section class="accessories">
+
+<div class="accessory-card">
+<img src="images/attar.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Attar Travel Set</h3>
+<p>₹1350</p>
+</div>
+<button onclick="addToCart('ESSENTRA Attar Travel Set', 1350)">Add to Cart</button>
+</div>
+</div>
+
+<div class="accessory-card">
+<img src="images/wardrobe.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Fragrance Wardrobe</h3>
+<p>₹2000</p>
+</div>
+<button onclick="addToCart('ESSENTRA Fragrance Wardrobe', 2000)">Add to Cart</button>
+</div>
+</div>
+
+<div class="accessory-card">
+<img src="images/pouch.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Travel Pouch</h3>
+<p>₹750</p>
+</div>
+<button onclick="addToCart('ESSENTRA Travel Pouch', 750)">Add to Cart</button>
+</div>
+</div>
+
+<div class="accessory-card">
+<img src="images/tray.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Vanity Tray</h3>
+<p>₹1650</p>
+</div>
+<button onclick="addToCart('ESSENTRA Vanity Tray', 1650)">Add to Cart</button>
+</div>
+</div>
+
+</section>
+
+
+<!-- BANNER -->
+<section class="image-hero">
+<img src="images/banner.png">
+</section>
+
+
+<!-- LAST 4 PRODUCTS -->
+<section class="accessories">
+
+<div class="accessory-card">
+<img src="images/pod pouch.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Pod Pouch</h3>
+<p>₹1500</p>
+</div>
+<button onclick="addToCart('ESSENTRA Pod Pouch', 1500)">Add to Cart</button>
+</div>
+</div>
+
+<div class="accessory-card">
+<img src="images/perfume tag.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Perfume Tag</h3>
+<p>₹250</p>
+</div>
+<button onclick="addToCart('ESSENTRA Perfume Tag', 250)">Add to Cart</button>
+</div>
+</div>
+
+<div class="accessory-card">
+<img src="images/pod.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Pod</h3>
+<p>₹1350</p>
+</div>
+<button onclick="addToCart('ESSENTRA Pod', 1350)">Add to Cart</button>
+</div>
+</div>
+
+<div class="accessory-card">
+<img src="images/bracelet.png">
+<div class="card-info">
+<div>
+<h3>ESSENTRA Perfume Bracelet</h3>
+<p>₹599</p>
+</div>
+<button onclick="addToCart('ESSENTRA Perfume Bracelet', 599)">Add to Cart</button>
+</div>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessories - Essentra</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- BRAND NAME -->
+<div class="brand">
+ESSENTRA
+</div>
+
+<!-- TOP BAR -->
+<header class="top-bar">
+    <div class="logo-section">
+        <div class="logo-box">
+            <img src="images/logo.png">
+        </div>
+        <div class="logo-text">
+            <span>Unleash</span>
+            <span>Your Essence</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        
+        <div class="profile-container">
+            <i class="fa-regular fa-user icon"></i>
+            <div class="profile-dropdown" id="profileMenu">
+                <p id="userDisplay">Guest</p>
+                <hr>
+                <a href="#" onclick="logout()">Sign Out</a>
+            </div>
+        </div>
+
+        <a href="cart.html">
+            <i class="fa-solid fa-bag-shopping icon"></i>
+        </a>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="index.html#signature">Signature Perfume</a>
+<a href="best seller.html#best-seller">Best Seller</a>
+<a href="accessories.html">Accessories</a>
+<a href="gift pack.html">Gift Pack</a>
+</nav>
+
+<h1 class="page-title">Signature Collection</h1>
+
+<section class="signature-grid">
+
+<!-- 1 -->
+<div class="accessory-card">
+<img src="images/smoky.png">
+<div class="card-info">
+<div>
+<h3>Smoky Oud</h3>
+<p>₹2999</p>
+</div>
+<button onclick="addToCart('Smoky Oud', 2999)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="accessory-card">
+<img src="images/sport.png">
+<div class="card-info">
+<div>
+<h3>Sport Energy</h3>
+<p>₹1599</p>
+</div>
+<button onclick="addToCart('Sport Energy', 1599)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="accessory-card">
+<img src="images/night.png">
+<div class="card-info">
+<div>
+<h3>Night Musk</h3>
+<p>₹1750</p>
+</div>
+<button onclick="addToCart('Night Musk', 1750)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="accessory-card">
+<img src="images/office.png">
+<div class="card-info">
+<div>
+<h3>Office Fresh</h3>
+<p>₹1999</p>
+</div>
+<button onclick="addToCart('Office Fresh', 1999)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="accessory-card">
+<img src="images/leather.png">
+<div class="card-info">
+<div>
+<h3>Leather Perfume</h3>
+<p>₹1250</p>
+</div>
+<button onclick="addToCart('Leather Perfume', 1250)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="accessory-card">
+<img src="images/vanilla.png">
+<div class="card-info">
+<div>
+<h3>Vanilla Dream</h3>
+<p>₹1650</p>
+</div>
+<button onclick="addToCart('Vanilla Dream', 1650)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="accessory-card">
+<img src="images/sweet.png">
+<div class="card-info">
+<div>
+<h3>Sweet Candy</h3>
+<p>₹1550</p>
+</div>
+<button onclick="addToCart('Sweet Candy', 1550)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="accessory-card">
+<img src="images/soft.png">
+<div class="card-info">
+<div>
+<h3>Soft Musk</h3>
+<p>₹1750</p>
+</div>
+<button onclick="addToCart('Soft Musk', 1750)">Add to Cart</button>
+</div>
+</div>
+
+<div class="image-hero">
+<img src="images/banner1.png">
+</div>
+
+
+<!-- 9 -->
+<div class="accessory-card">
+<img src="images/summer.png">
+<div class="card-info">
+<div>
+<h3>Summer Fresh</h3>
+<p>₹1500</p>
+</div>
+<button onclick="addToCart('Summer Fresh', 1500)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 10 -->
+<div class="accessory-card">
+<img src="images/elegant.png">
+<div class="card-info">
+<div>
+<h3>Elegant Night</h3>
+<p>₹2250</p>
+</div>
+<button onclick="addToCart('Elegant Night', 2250)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 11 -->
+<div class="accessory-card">
+<img src="images/fresh.png">
+<div class="card-info">
+<div>
+<h3>Fresh Citrus</h3>
+<p>₹1850</p>
+</div>
+<button onclick="addToCart('Fresh Citrus', 1850)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 12 -->
+<div class="accessory-card">
+<img src="images/mint.png">
+<div class="card-info">
+<div>
+<h3>Mint Splash</h3>
+<p>₹1650</p>
+</div>
+<button onclick="addToCart('Mint Splash', 1650)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 13 -->
+<div class="accessory-card">
+<img src="images/sandalwood.png">
+<div class="card-info">
+<div>
+<h3>Sandalwood Touch</h3>
+<p>₹1450</p>
+</div>
+<button onclick="addToCart('Sandalwood Touch', 1450)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 14 -->
+<div class="accessory-card">
+<img src="images/urban.png">
+<div class="card-info">
+<div>
+<h3>Urban Mist</h3>
+<p>₹1950</p>
+</div>
+<button onclick="addToCart('Urban Mist', 1950)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 15 -->
+<div class="accessory-card">
+<img src="images/golden.png">
+<div class="card-info">
+<div>
+<h3>Golden Musk</h3>
+<p>₹1350</p>
+</div>
+<button onclick="addToCart('Golden Musk', 1350)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 16 -->
+<div class="accessory-card">
+<img src="images/crystal.png">
+<div class="card-info">
+<div>
+<h3>Crystal Fresh</h3>
+<p>₹1250</p>
+</div>
+<button onclick="addToCart('Crystal Fresh', 1250)">Add to Cart</button>
+</div>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essentra</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- BRAND NAME -->
+
+<div class="brand">
+ESSENTRA
+</div>
+
+
+<!-- TOP BAR -->
+
+<header class="top-bar">
+
+<div class="logo-section">
+
+<div class="logo-box">
+<img src="images/logo.png">
+</div>
+
+<div class="logo-text">
+<span>Unleash</span>
+<span>Your Essence</span>
+</div>
+
+</div>
+
+
+<div class="icons">
+
+
+<div class="profile-container">
+    <i class="fa-regular fa-user icon"></i>
+    <div class="profile-dropdown" id="profileMenu">
+        <p id="userDisplay">Guest</p>
+        <hr>
+        <a href="#" onclick="logout()">Sign Out</a>
+    </div>
+</div>
+<a href="cart.html">
+<i class="fa-solid fa-bag-shopping icon"></i>
+</a>
+
+</div>
+
+</header>
+
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+<a href="#">Home</a>
+<a href="signature.html">Signature Perfume</a>
+<a href="best seller.html#best-seller">Best Seller</a>
+<a href="accessories.html">Accessories</a>
+<a href="gift pack.html">Gift Pack</a>
+
+</nav>
+
+<!-- INTRO VIDEO -->
+
+<section class="hero">
+
+<video autoplay muted loop>
+<source src="intro.mp4" type="video/mp4">
+</video>
+
+</section>
+
+
+<!-- BEST SELLER SECTION -->
+
+<section class="best-seller" id="best-seller">
+
+<h2>Best Seller</h2>
+
+<div class="product-container">
+
+<div class="product-card">
+<img src="images/lavender.png" alt="">
+<h3>Violet Calm</h3>
+<p class="price">₹1500</p>
+</div>
+
+<div class="product-card">
+<img src="images/musk.png" alt="">
+<h3>Pure Musk</h3>
+<p class="price">₹1650</p>
+</div>
+
+<div class="product-card">
+<img src="images/glam.png" alt="">
+<h3>Golden Glam</h3>
+<p class="price">₹1800</p>
+</div>
+
+<div class="product-card">
+<img src="images/ocean.png" alt="">
+<h3>Azure Breeze</h3>
+<p class="price">₹1700</p>
+</div>
+
+<div class="product-card">
+<img src="images/oud.png" alt="">
+<h3>Royal Oud</h3>
+<p class="price">₹2000</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- OUR FRAGRANCE SECTION -->
+
+<section class="best-seller">
+
+<h2>Our Fragrance</h2>
+
+<div class="product-container">
+
+<div class="product-card">
+<img src="images/cherry.png" alt="">
+<h3>Cherry Blossom</h3>
+<p class="price">₹1750</p>
+</div>
+
+<div class="product-card">
+<img src="images/rain.png" alt="">
+<h3>Rain Drop</h3>
+<p class="price">₹1600</p>
+</div>
+
+<div class="product-card">
+<img src="images/amber.png" alt="">
+<h3>Amber Gold</h3>
+<p class="price">₹1950</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+
+<section class="reviews">
+
+<h2>What Our Customers Say</h2>
+
+<div class="review-container">
+
+<div class="review-card">
+<img src="images/user1.png">
+<p>"Absolutely love the fragrance. It's fresh, elegant and lasts all day."</p>
+<h4>— Aanya Sharma</h4>
+</div>
+
+<div class="review-card">
+<img src="images/user2.png">
+<p>"The bottle design and scent combination feels truly premium."</p>
+<h4>— Rohan Mehta</h4>
+</div>
+
+<div class="review-card">
+<img src="images/user3.png">
+<p>"Cherry Blossom from Essentra is now my everyday perfume."</p>
+<h4>— Kavya Nair</h4>
+</div>
+
+<div class="review-card">
+<img src="images/user4.png">
+<p>"Amazing fragrance quality for the price. Highly recommended."</p>
+<h4>— Arjun Verma</h4>
+</div>
+
+<div class="review-card">
+<img src="images/user5.png">
+<p>"Elegant, long-lasting and perfect for special occasions."</p>
+<h4>— Sneha Kapoor</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- SIGNATURE VIDEO -->
+
+<section class="signature-video">
+
+<video autoplay muted loop>
+<source src="signature.mp4" type="video/mp4">
+</video>
+
+<div class="signature-overlay">
+<h2>Discover Our Signature Collection</h2>
+<a href="signature.html" class="explore-btn">Explore</a>
+</div>
+
+</section>
+
+<!-- SIGNATURE PERFUMES -->
+
+<section class="signature-perfumes" id="signature">
+
+<!-- FOREST WHISPER -->
+
+<div class="signature-row">
+
+<div class="signature-image">
+<img src="images/forest.png" alt="Forest Whisper">
+</div>
+
+<div class="signature-text">
+<h2>Forest Whisper</h2>
+
+<p>
+Forest Whisper captures the calm essence of a deep green forest. 
+Fresh pine, soft moss, and rich cedarwood blend together to create 
+a refreshing yet warm woody fragrance that feels natural, grounding, 
+and effortlessly elegant.
+</p>
+
+<a href="best seller.html" class="view-btn">View Now</a>
+
+</div>
+
+</div>
+
+
+<!-- CEDAR DRIFT -->
+
+<div class="signature-row reverse">
+
+<div class="signature-image">
+<img src="images/cedar.png" alt="Cedar Drift">
+</div>
+
+<div class="signature-text">
+<h2>Cedar Drift</h2>
+
+<p>
+Cedar Drift blends warm cedarwood with hints of amber and smooth 
+earthy tones. This fragrance delivers a calm woody character with 
+a subtle fresh breeze, perfect for a sophisticated and timeless scent.
+</p>
+
+<a href="best seller.html" class="view-btn">View Now</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="gender-section">
+
+<h2 class="gender-title">SHOP BY <span>GENDER</span></h2>
+
+<div class="gender-container">
+
+<a href="signature.html" class="gender-card">
+<img src="images/she.jpg">
+<div class="gender-text">
+SHE <span>→</span>
+</div>
+</a>
+
+<a href="signature.html" class="gender-card">
+<img src="images/he.jpg">
+<div class="gender-text">
+HE <span>→</span>
+</div>
+</a>
+
+<a href="signature.html" class="gender-card">
+<img src="images/unisex.jpg">
+<div class="gender-text">
+UNISEX <span>→</span>
+</div>
+</a>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div class="footer-top">
+
+<div class="footer-column">
+<h3>MEN'S PERFUMES</h3>
+<ul>
+<li>Woody Perfume</li>
+<li>Spicy Perfume</li>
+<li>Leather Perfume</li>
+<li>Citrus Fresh</li>
+<li>Ocean Breeze</li>
+<li>Smoky Oud</li>
+<li>Night Musk</li>
+<li>Office Fresh</li>
+<li>Sport Energy</li>
+<li>Long Lasting Elite</li>
+</ul>
+</div>
+
+
+<div class="footer-column">
+<h3>WOMEN'S PERFUMES</h3>
+<ul>
+<li>Rose Bloom</li>
+<li>Vanilla Dream</li>
+<li>Floral Garden</li>
+<li>Sweet Candy</li>
+<li>Jasmine Glow</li>
+<li>Soft Musk</li>
+<li>Cherry Blossom</li>
+<li>Summer Fresh</li>
+<li>Elegant Night</li>
+<li>Luxury Floral</li>
+</ul>
+</div>
+
+
+<div class="footer-column">
+<h3>UNISEX PERFUMES</h3>
+<ul>
+<li>Amber Fusion</li>
+<li>Oud Royal</li>
+<li>Fresh Citrus</li>
+<li>Mint Splash</li>
+<li>Sandalwood Touch</li>
+<li>Ocean Breeze</li>
+<li>Lavender Calm</li>
+<li>Urban Mist</li>
+<li>Golden Musk</li>
+<li>Crystal Fresh</li>
+</ul>
+</div>
+
+
+<div class="footer-column">
+<h3>PERFUME NOTES</h3>
+<ul>
+<li>Vanilla Perfumes</li>
+<li>Rose Perfumes</li>
+<li>Oud Perfumes</li>
+<li>Sweet Perfumes</li>
+<li>Jasmine Perfumes</li>
+<li>Natural Perfumes</li>
+<li>Citrus Perfumes</li>
+<li>Spicy Perfumes</li>
+<li>Woody Perfumes</li>
+<li>Fresh Perfumes</li>
+</ul>
+</div>
+
+</div>
+
+
+
+<div class="footer-bottom">
+
+<div class="footer-column">
+<h3>CATEGORIES</h3>
+<ul>
+<li>Shop All</li>
+<li>Best Sellers</li>
+<li>Luxury Collection</li>
+<li>Men Collection</li>
+<li>Women Collection</li>
+<li>Unisex Collection</li>
+<li>Gift Sets</li>
+<li>New Arrivals</li>
+</ul>
+</div>
+
+
+<div class="footer-column">
+<h3>SUPPORT</h3>
+<ul>
+<li>Contact Us</li>
+<li>Privacy Policy</li>
+<li>Refund Policy</li>
+<li>Shipping Details</li>
+<li>About Pitch Makers</li>
+<li>Blogs</li>
+</ul>
+</div>
+
+
+<div class="footer-column">
+<h3>CONTACT US</h3>
+<p>
+Essentra Fragrance Pvt Ltd<br>
+Chennai, Tamil Nadu<br>
+India
+</p>
+
+<p>
+support@reallyessentra.com
+</p>
+
+<p>
+Timing: 9:00 AM – 8:00 PM<br>
+Monday – Saturday
+</p>
+
+</div>
+
+
+
+<div class="footer-column">
+<h3>EXCLUSIVE</h3>
+
+<input type="email" placeholder="Enter email here" class="email-box">
+
+<p class="newsletter">
+Sign up to get updates about new perfume launches,
+exclusive deals and special offers.
+</p>
+
+<div class="social">
+<span>🌐</span>
+<span>📷</span>
+<span>🎵</span>
+<span>▶</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+© 2026 Essentra Luxury
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+<script>updateProfileStatus();</script>
+
+</body>
+</html>

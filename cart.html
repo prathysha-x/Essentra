@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Essentra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="brand">ESSENTRA</div>
+
+<h1 class="page-title" style="text-align:center; margin-top:20px;">Your Cart</h1>
+
+<div id="cartItems" style="padding:40px; max-width: 800px; margin: auto;"></div>
+
+<h2 id="total" style="text-align:center;"></h2>
+
+<div style="text-align:center; margin:20px;">
+    <button onclick="openPaymentModal()" style="padding:15px 30px; background: #0a1f44; color: white; border: none; cursor: pointer; border-radius: 5px; font-weight: bold; font-size: 16px;">
+        Complete Purchase
+    </button>
+</div>
+
+<div class="modal-overlay" id="paymentModal">
+    <div class="modal-box">
+        <h3 style="color: #0a1f44; margin-bottom: 20px;">Select Payment Method</h3>
+        
+        <div style="background: #f9f9f9; padding: 15px; border-radius: 10px; margin-bottom: 20px; text-align: left; border: 1px solid #ddd;">
+            <input type="radio" id="cod" name="payment" value="COD" checked>
+            <label for="cod" style="font-size: 16px; margin-left: 10px; cursor: pointer; font-weight: 500;">
+                <i class="fa-solid fa-money-bill-1-wave"></i> Cash on Delivery (COD)
+            </label>
+        </div>
+
+        <button class="login-btn" onclick="placeOrder()" style="width: 100%; padding: 12px; background: #0a1f44; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600;">
+            Place Order
+        </button>
+        
+        <p onclick="closePaymentModal()" style="margin-top:15px; cursor:pointer; font-size:13px; color:gray; text-decoration: underline;">
+            Go Back to Cart
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+    // 1. FUNCTION TO RENDER THE CART
+    function renderCart() {
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        let container = document.getElementById("cartItems");
+        let totalDisplay = document.getElementById("total");
+        let total = 0;
+
+        // Clear container before rendering
+        container.innerHTML = "";
+
+        if (cart.length === 0) {
+            container.innerHTML = "<h2 style='text-align:center; color:gray;'>Your cart is empty</h2>";
+            totalDisplay.style.display = "none";
+        } else {
+            totalDisplay.style.display = "block";
+            cart.forEach((item, index) => {
+                container.innerHTML += `
+                <div style="background:white; padding:15px; margin:10px 0; border-radius:10px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+                    <div style="text-align: left;">
+                        <h3 style="margin: 0; color: #0a1f44;">${item.name}</h3>
+                        <p style="margin: 5px 0 0; color: #666;">₹${item.price}</p>
+                    </div>
+                    <button onclick="removeFromCart(${index})" style="background:none; border:none; color:#e74c3c; cursor:pointer; font-size:18px;">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+                `;
+                total += item.price;
+            });
+            totalDisplay.innerText = "Total Amount: ₹" + total;
+        }
+    }
+
+    // 2. INITIAL LOAD
+    renderCart();
+
+    // 3. MODAL FUNCTIONS
+    function openPaymentModal() {
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        if (cart.length === 0) {
+            showNotification("<i class='fa-solid fa-cart-shopping'></i> Your cart is empty!");
+            return;
+        }
+        document.getElementById("paymentModal").style.display = "flex";
+    }
+
+    function closePaymentModal() {
+        document.getElementById("paymentModal").style.display = "none";
+    }
+</script>
+</body>
+</html>

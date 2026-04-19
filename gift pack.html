@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gift Pack - Essentra</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FONT AWESOME (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- BRAND NAME -->
+<div class="brand">
+ESSENTRA
+</div>
+
+<!-- TOP BAR -->
+<header class="top-bar">
+    <div class="logo-section">
+        <div class="logo-box">
+            <img src="images/logo.png">
+        </div>
+        <div class="logo-text">
+            <span>Unleash</span>
+            <span>Your Essence</span>
+        </div>
+    </div>
+
+    <div class="icons">
+        
+        <div class="profile-container">
+            <i class="fa-regular fa-user icon"></i>
+            <div class="profile-dropdown" id="profileMenu">
+                <p id="userDisplay">Guest</p>
+                <hr>
+                <a href="#" onclick="logout()">Sign Out</a>
+            </div>
+        </div>
+
+        <a href="cart.html">
+            <i class="fa-solid fa-bag-shopping icon"></i>
+        </a>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="signature.html">Signature Perfume</a>
+<a href="best seller.html#best-seller">Best Seller</a>
+<a href="accessories.html">Accessories</a>
+<a href="gift pack.html">Gift Pack</a>
+</nav>
+
+<!-- PAGE TITLE -->
+<h1 class="page-title">Gift Packs</h1>
+
+<!-- PRODUCTS (SAME AS ACCESSORIES) -->
+<section class="accessories">
+
+<!-- PRODUCT 1 -->
+<div class="accessory-card">
+<img src="images/g1.png">
+
+<div class="card-info">
+<div>
+<h3>ESSENTRA Pods and Pouches</h3>
+<p>₹1499</p>
+</div>
+<button onclick="addToCart('ESSENTRA Pods and Pouches', 1499)">Add to Cart</button>
+</div>
+</div>
+
+<!-- PRODUCT 2 -->
+<div class="accessory-card">
+<img src="images/g2.png">
+
+<div class="card-info">
+<div>
+<h3>ESSENTRA Premium Perfume Set</h3>
+<p>₹2999</p>
+</div>
+<button onclick="addToCart('ESSENTRA Premium Perfume Set', 2999)">Add to Cart</button>
+</div>
+</div>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>
